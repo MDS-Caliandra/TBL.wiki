@@ -25,7 +25,7 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 | Nome | GitHub | Papel |
 | --- | --- | --- |
 | Cristiane Ramos | [cristianesramos](https://github.com/cristianesramos) | Professora |
-| Ricardo Ajáx | [rikosdf](https://github.com/rikosdf) | Professor |
+| Ricardo Ajax | [rikosdf](https://github.com/rikosdf) | Professor |
 | Emanoel Belchior | [nukdown](https://github.com/nukdown) | Monitor |
 | Matheus Silva | [Matheusbsilva](https://github.com/Matheusbsilva) | Monitor |
 | Victor Arnaud | [VictorArnaud](https://github.com/VictorArnaud) | Cliente |
