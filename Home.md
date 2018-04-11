@@ -1,0 +1,32 @@
+# Caliandra TBL
+
+Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem colaborativa que se concentra em um ciclo de três passos:
+
+* **Preparação**: Basicamente a(o) professor(a) irá disponibilizar de artigos e livros para estudo que será a preparação para a avaliação;
+
+* **Avaliações em classe:** A primeira avaliação é individual e a segunda em grupo para testar o conhecimento adquirido na preparação cada um com seu respectivo peso;
+
+* **Pequeno projeto centrado na aplicação:** Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
+
+
+# Equipe MDS
+
+| Matrícula | Nome | GitHub | Papel |
+| --- | --- | --- | --- |
+| 14/0079505 | Alexandre dos Santos de Souza | [Alexandree-Santos](https://github.com/Alexandree-Santos) | Team (Developer) |
+| 14/0080619 | Camila Carneiro Ferrer Santos | [CamilaFerrer](https://github.com/CamilaFerrer) | Team (Developer) |
+| 16/0120918 | Gabriel de Jesus Carvalho | [GabrielOak](https://github.com/GabrielOak) | Team (Developer) |
+| 14/0146156 | João Victor Lustosa Braz | [ritzare](https://github.com/ritzare) | Team (Developer) |
+| 14/0155350 | Matheus Filipe Faria Alves de Andrade | [MatheusFilipe95](https://github.com/MatheusFilipe95) | Team (Developer) |
+| 15/0023251 | Vinícius da Costa Ferreira | [Nief13](https://github.com/Nief13) | Team (Developer) |
+
+# Gerenciamento
+
+| Nome | GitHub | Papel |
+| --- | --- | --- |
+| Cristiane Ramos | [cristianesramos](https://github.com/cristianesramos) | Professora |
+| Ricardo Ajáx | [rikosdf](https://github.com/rikosdf) | Professor |
+| Emanoel Belchior | [nukdown](https://github.com/nukdown) | Monitor |
+| Matheus Silva | [Matheusbsilva](https://github.com/Matheusbsilva) | Monitor |
+| Victor Arnaud | [VictorArnaud](https://github.com/VictorArnaud) | Cliente |
+
