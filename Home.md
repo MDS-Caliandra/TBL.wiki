@@ -1,4 +1,6 @@
-# Caliandra TBL
+![TBL Caliandra](https://github.com/CamilaFerrer/MDSCaliandra/blob/master/TBLC.png)
+
+# TBL Caliandra 
 
 Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem colaborativa que se concentra em um ciclo de três passos:
 
