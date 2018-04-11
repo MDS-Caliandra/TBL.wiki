@@ -6,5 +6,5 @@
 
 ## Sprints
 **Sprint 0**
-* Planejamento
+* [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S0)
 * Resultados
