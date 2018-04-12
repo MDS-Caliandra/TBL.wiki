@@ -9,7 +9,7 @@
 
 ## Papéis
 
-Não se teve papel definido para essa Sprint, já que o foco foi o alinhamento da equipe e definições de funcionamento das futuras Sprints. Porém os monitores assumiram o papel de _Scrum Master_ para a Sprint 00.
+Não houve papel definido para essa Sprint, já que o foco foi o alinhamento da equipe e definições do funcionamento das futuras Sprints. Porém os monitores assumiram o papel de _Scrum Master_ para a Sprint 00.
 
 ## Backlog
 
