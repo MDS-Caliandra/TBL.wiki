@@ -28,6 +28,9 @@
 
 ## Quadro de Conhecimentos
 
+![Quadro de Conhecimento](https://i.imgur.com/IhtGAyl.png)
+
+![Legenda](https://i.imgur.com/XGoT5g6.png)
 
 ## Levantamento de Requisitos
 
