@@ -1,13 +1,19 @@
 ## Horários
 
 ### Dia e horário da _Sprint Planning_
-
+Domingo às --:-- (*online*)
 
 ### Horário de _Daily Meeting_
-* Todos os dias às 22h via Hangouts
+* **Segunda:** 
+* **Terça:** 
+* **Quarta:** 
+* **Quinta:** 
+* **Sexta:** 13:15
+* **Sábado:**
+* **Domingo:** 11:00
 
 ### Dia e Horário da _Sprint Review_
-
+Sábado às --:-- (*online*)
 
 
 ## Papéis
