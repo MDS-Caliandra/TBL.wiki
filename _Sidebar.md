@@ -2,7 +2,7 @@
 
 ### [Release 01](https://github.com/MDS-Caliandra/TBL/wiki/Release-01)
 
-### Release 02
+### [Release 02](https://github.com/MDS-Caliandra/TBL/wiki/Release-02)
 
 ### Sprints
 * **Sprint 0**
