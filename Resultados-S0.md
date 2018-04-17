@@ -40,4 +40,4 @@ Sábado às 14:15 (*online*)
 
 ## Levantamento de Requisitos
 
-
+Foram elaboradas diversas perguntas a respeito da funcionalidade a ser desenvolvida na Release 01. Na segunda-feira 16/04, essas perguntas foram utilizadas em reunião com o cliente para fazer o levantamento de requisitos.
