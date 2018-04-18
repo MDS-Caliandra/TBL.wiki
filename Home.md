@@ -1,4 +1,4 @@
-![TBL Caliandra](https://github.com/CamilaFerrer/MDSCaliandra/blob/master/TBLC.png)
+![TBL Caliandra](https://i.imgur.com/tfm3IWu.png)
 
 # TBL Caliandra 
 
