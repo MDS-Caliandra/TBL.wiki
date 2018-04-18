@@ -1,4 +1,4 @@
-![TBLCaliandra](https://github.com/CamilaFerrer/MDSCaliandra/blob/master/TBLC-Logo.png)
+![TBLCaliandra](https://i.imgur.com/pzxYMak.png)
 
 ### [Release 01](https://github.com/MDS-Caliandra/TBL/wiki/Release-01)
 
@@ -9,5 +9,5 @@
   * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S0)
   * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-S0)
 * **Sprint 1**
-  * Planejamento
+  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S1)
   * Resultados
