@@ -8,3 +8,6 @@
 * **Sprint 0**
   * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S0)
   * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-S0)
+* **Sprint 1**
+  * Planejamento
+  * Resultados
