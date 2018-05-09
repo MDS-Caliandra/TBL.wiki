@@ -1,9 +1,4 @@
-## Horários
-
-### Dia e horário da _Sprint Planning_
-Domingo às 11:15 (*online*)
-
-### _Daily Meeting_
+## _Daily Meeting_
 
 |    Nome     |  Domingo  |  Segunda  |  Terça  |    Quarta  |    Quinta  |    Sexta  |    Sábado  |
 | :---------: | :-------: | :-------: | :-----: | :--------: | :--------: | :-------: | :--------: |
@@ -13,10 +8,6 @@ Domingo às 11:15 (*online*)
 | João Victor | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
 | Matheus     | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :x: | :x: | :x: |
 | Vinícius    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: |
-
-### Dia e Horário da _Sprint Review_
-Sábado às 14:15 (*online*)
-
 
 ## Quadro de Conhecimentos
 
