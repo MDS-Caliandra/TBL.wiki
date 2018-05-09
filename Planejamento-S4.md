@@ -22,6 +22,7 @@
 
 | ID | Descrição | Responsáveis | Status |
 | -- | --------- | :----------: | :----: |
+| [#8](https://github.com/MDS-Caliandra/TBL/issues/8) | Realizar uma reunião para obter as estória de usuário necessárias para desenvolver a Release 1 | Todos | Nova |
 | [US01]() |  | João Victor e Matheus| Nova |
 | [US08]() |  | Alexandre e Camila | Nova |
 | [US09]() |  | Gabriel e Vinícius | Nova |
