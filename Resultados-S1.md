@@ -1,0 +1,26 @@
+## _Sprint Review_
+
+Após realizada reunião com o cliente para tirar dúvidas sobre a aplicação de Avaliação em Pares, percebeu-se uma grande defasagem no conhecimento da equipe em relação as tecnologias necessárias para desenvolver a aplicação.
+
+## _Daily Meeting_
+
+Semana: de 15/04 a 21/04
+
+|    Nome     |  Domingo  |  Segunda |   Terça   |  Quarta  |   Quinta  |   Sexta  |   Sábado  |
+| :---------: | :-------: | :------: | :-------: | :------: | :-------: | :------: | :-------: |
+| Alexandre   |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |
+| Camila      |    ✔️    |    ❌    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |
+| Gabriel     |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |
+| João Victor |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |
+| Matheus     |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |
+| Vinícius    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |
+
+| Presente  |  Ausente |
+| :-------: | :------: |
+|    ✔️    |    ❌    |
+
+## Quadro de Conhecimentos
+
+![Quadro de Conhecimento](https://i.imgur.com/8BWnfjY.png)
+
+![Legenda](https://i.imgur.com/XGoT5g6.png)
