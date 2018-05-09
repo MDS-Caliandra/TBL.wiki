@@ -25,7 +25,7 @@ Sábado às 14:15 (*online*)
 
 ### Project Owner
 * Levantar e documentar o product backlog
-* Comunicar e documentar todas as duvidas e impecílios da equipe diante do cliente
+* Comunicar e documentar todas as duvidas e empecilhos da equipe diante do cliente
 
 ### Equipe de desenvolvimento (demais membros)
 * Participar dos rituais de equipe
