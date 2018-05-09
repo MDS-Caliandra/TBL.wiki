@@ -1,5 +1,7 @@
 ## _Daily Meeting_
 
+Semana: de 29/04 a 05/05
+
 |    Nome     |  Domingo  |  Segunda |   Terça   |  Quarta  |   Quinta  |   Sexta  |   Sábado  |
 | :---------: | :-------: | :------: | :-------: | :------: | :-------: | :------: | :-------: |
 | Alexandre   |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ❌    |    ✔️    |    ✔️    |
@@ -9,8 +11,18 @@
 | Matheus     |    ✔️    |    ✔️    |    ❌    |    ✔️    |    ❌    |    ❌    |    ❌    |
 | Vinícius    |    ✔️    |    ✔️    |    ✔️    |    ✔️    |    ❌    |    ✔️    |    ✔️    |
 
+| Presente  |  Ausente |
+| :-------: | :------: |
+|    ✔️    |    ❌    |
+
+## Evolução do Conhecimentos
+
+![Quadro de Evolução](https://i.imgur.com/28xIPj7.png)
+
+![Legenda](https://i.imgur.com/J43jiZr.png)
+
 ## Quadro de Conhecimentos
 
-![Quadro de Conhecimento](https://i.imgur.com/EbAr9Z7.png)
+![Quadro de Conhecimento](https://i.imgur.com/Dvjb4i2.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
