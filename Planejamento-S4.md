@@ -23,10 +23,10 @@
 | ID | Descrição | Responsáveis | Status |
 | -- | --------- | :----------: | :----: |
 | [#8](https://github.com/MDS-Caliandra/TBL/issues/8) | Realizar uma reunião para obter as estória de usuário necessárias para desenvolver a Release 1 | Todos | Nova |
-| [US01]() |  | João Victor e Matheus| Nova |
-| [US08]() |  | Alexandre e Camila | Nova |
-| [US09]() |  | Gabriel e Vinícius | Nova |
-| [US11]() |  | Alexandre e Camila | Nova |
+| [US01](https://github.com/MDS-Caliandra/TBL/issues/14) | Eu como administrador desejo limitar o número de pontos a serem distribuídos | João Victor e Matheus| Nova |
+| [US08](https://github.com/MDS-Caliandra/TBL/issues/21) | Eu como aluno desejo que ter um botão com as instruções sobre a avaliação em pares | Alexandre e Camila | Nova |
+| [US09](https://github.com/MDS-Caliandra/TBL/issues/22) | Eu como professor quero que seja atribuído a nota zero caso o aluno não avalie | Gabriel e Vinícius | Nova |
+| [US11](https://github.com/MDS-Caliandra/TBL/issues/24) | Eu como administrador desejo que a pontuação seja dada em números inteiros | Alexandre e Camila | Nova |
 
 
 ## Pareamento
