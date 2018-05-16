@@ -19,7 +19,7 @@ Semana: de 29/04 a 05/05
 
 ![Quadro de Evolução](https://i.imgur.com/yKjPUbM.png)
 
-![Legenda](https://i.imgur.com/J43jiZr.png)
+![Legenda](https://i.imgur.com/2aovsjp.png)
 
 ## Quadro de Conhecimentos
 
