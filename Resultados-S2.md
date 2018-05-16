@@ -17,7 +17,7 @@ Semana: de 22/04 a 28/04
 
 ## Evolução do Conhecimentos
 
-![Quadro de Evolução](https://i.imgur.com/whXmlLs.png)
+![Quadro de Evolução](https://i.imgur.com/Hdbd24e.png)
 
 ![Legenda](https://i.imgur.com/2aovsjp.png)
 
