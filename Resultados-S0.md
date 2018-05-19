@@ -37,8 +37,11 @@ Sábado às 14:15 (*online*)
 ![Quadro de Conhecimento](https://i.imgur.com/IhtGAyl.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
+
 ## Burndown 
-![Burndown ](https://prnt.sc/jjr47g)
+
+![Burndown ](https://imgur.com/a/2u9Auvo)
+
 ## Levantamento de Requisitos
 
 Foram elaboradas diversas perguntas a respeito da funcionalidade a ser desenvolvida na Release 01. Na segunda-feira 16/04, essas perguntas foram utilizadas em reunião com o cliente para fazer o levantamento de requisitos.
