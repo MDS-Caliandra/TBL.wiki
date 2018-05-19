@@ -40,7 +40,7 @@ Sábado às 14:15 (*online*)
 
 ## Burndown 
 
-![Burndown ](https://imgur.com/a/2u9Auvo)
+![Burndown ](https://imgur.com/GT3bzDJ)
 
 ## Levantamento de Requisitos
 
