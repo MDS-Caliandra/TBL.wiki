@@ -23,7 +23,7 @@ Semana: de 06/05 a 12/05
 
 ## Quadro de Conhecimentos
 
-![Quadro de Conhecimento](https://imgur.com/0DXXrAA.png)
+![Quadro de Conhecimento](https://i.imgur.com/Dvjb4i2.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
 
