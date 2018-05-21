@@ -18,6 +18,22 @@
 | Matheus     | Desenvolvedor |
 | Vinícius    | Desenvolvedor |
 
+## Backlog
+
+## Pareamento
+
+O pareamento para essa Sprint foi realizado por meio do quadro de conhecimentos.
+
+| _Equipe Caliandra_ | Alexandre | Camila | Gabriel | João Victor | Matheus | Vinícius |
+| :----------------: | :-------: | :----: | :-----: | :---------: | :-----: | :------: |
+|    **Alexandre**   |           |   :o:  |         |             |         |          |
+|      **Camila**    |           |        |         |             |         |          |
+|     **Gabriel**    |           |        |         |             |         |    :o:   |
+|   **João Victor**  |           |        |         |             |   :o:   |          |
+|     **Matheus**    |           |        |         |             |         |          |
+|    **Vinícius**    |           |        |         |             |         |          |
+
+
 ## Presença
 
 |    Nome     |      Presente      |
