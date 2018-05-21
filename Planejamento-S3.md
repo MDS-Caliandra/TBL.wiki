@@ -18,9 +18,6 @@
 | Matheus     | Desenvolvedor |
 | Vinícius    | Desenvolvedor |
 
-## Backlog
-
-
 
 ## Pareamento
 
