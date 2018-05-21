@@ -16,7 +16,7 @@ Semana: de 06/05 a 12/05
 |    ✔️    |    ❌    |
 
 
-## Presença
+## Sprint Review 
 
 |    Nome     |      Presente      |
 | :---------: | :----------------: |
