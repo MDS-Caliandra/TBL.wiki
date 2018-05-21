@@ -15,6 +15,17 @@ Semana: de 06/05 a 12/05
 | :-------: | :------: |
 |    ✔️    |    ❌    |
 
+## Evolução do Conhecimentos
+
+![Quadro de Evolução](https://imgur.com/eWl9102.png)
+
+![Legenda](https://i.imgur.com/2aovsjp.png)
+
+## Quadro de Conhecimentos
+
+![Quadro de Conhecimento](https://imgur.com/0DXXrAA.png)
+
+![Legenda](https://i.imgur.com/XGoT5g6.png)
 
 ## Sprint Review 
 
