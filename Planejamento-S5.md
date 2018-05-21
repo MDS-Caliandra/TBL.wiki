@@ -19,6 +19,7 @@
 | Vinícius    | Desenvolvedor |
 
 ## Backlog
+Não ouve atualização nas demandas para a nova sprint e foi dado continuidade aos da sprint anterior
 
 ## Pareamento
 
