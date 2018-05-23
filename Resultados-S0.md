@@ -40,4 +40,4 @@ Sábado às 14:15 (*online*)
 
 ## Burndown 
 
-![Burndown ](https://i.imgur.com/GT3bzDJ.png)
+![Burndown S0](https://i.imgur.com/gKdDJBO.png)
