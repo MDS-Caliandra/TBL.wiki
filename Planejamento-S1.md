@@ -20,11 +20,13 @@
 
 ## Backlog
 
-| ID | Descrição | Responsáveis | Status |
-| -- | --------- | :----------: | :----: |
-| [#7](https://github.com/MDS-Caliandra/TBL/issues/7) | Realizar uma reunião com o cliente do sistema para descobrir seus requisitos para desenvolver a compreensão do domínio. | Todos | Nova |
-| [#8](https://github.com/MDS-Caliandra/TBL/issues/8) | Realizar uma reunião para obter um conjunto de requisitos bem definidos e documentação com os requisitos e decisões tomadas. | Todos | Nova |
-| [#9](https://github.com/MDS-Caliandra/TBL/issues/9) | Ter noção de como planejar o desenvolvimento de uma aplicação web e entendimento do funcionamento de uma aplicação web com Python | Todos | Nova |
+| ID | Descrição | Responsáveis | Status | Story Points |
+| -- | --------- | :----------: | :----: | :----------: |
+| [#7](https://github.com/MDS-Caliandra/TBL/issues/7) | Realizar uma reunião com o cliente do sistema para descobrir seus requisitos para desenvolver a compreensão do domínio. | Todos | Nova | 1 |
+| [#8](https://github.com/MDS-Caliandra/TBL/issues/8) | Realizar uma reunião para obter um conjunto de requisitos bem definidos e documentação com os requisitos e decisões tomadas. | Todos | Nova | 1 |
+| [#9](https://github.com/MDS-Caliandra/TBL/issues/9) | Ter noção de como planejar o desenvolvimento de uma aplicação web e entendimento do funcionamento de uma aplicação web com Python | Todos | Nova | 13 |
+| [#10](https://github.com/mds-caliandra/tbl/issues/10) | Ter noção do que é story points e como é utilizado | Todos | Nova | 1 |
+| [#11](https://github.com/mds-caliandra/tbl/issues/11) | Atualizar o quadro de conhecimento caso haja evolução de conhecimento de alguma das tecnologia | Todos | Nova | 1 |
 
 ## Pareamento
 
