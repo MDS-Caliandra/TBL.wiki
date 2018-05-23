@@ -29,4 +29,4 @@ Semana: de 22/04 a 28/04
 
 ## Burndown
 
-!{Burndown S2](https://i.imgur.com/rcFefIe.png)
+![Burndown S2](https://i.imgur.com/rcFefIe.png)
