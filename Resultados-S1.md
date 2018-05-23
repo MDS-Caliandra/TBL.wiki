@@ -24,3 +24,7 @@ Semana: de 15/04 a 21/04
 ![Quadro de Conhecimento](https://i.imgur.com/8BWnfjY.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
+
+## Levantamento de Requisitos
+
+Foram elaboradas diversas perguntas a respeito da funcionalidade a ser desenvolvida na Release 01. Na segunda-feira 16/04, essas perguntas foram utilizadas em reunião com o cliente para fazer o levantamento de requisitos.
