@@ -38,3 +38,7 @@ Semana: de 06/05 a 16/05
 ![Quadro de Conhecimento](https://i.imgur.com/Dvjb4i2.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
+
+## Burndown
+
+![Burndown S4](https://i.imgur.com/EvvvYm7.png)
