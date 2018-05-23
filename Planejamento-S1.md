@@ -1,11 +1,20 @@
 # Planejamento da Sprint
 
-## Reunião
+## _Sprint Planning_
 **Data:** 15/04
 
 **Local:** online
 
 **Horário:** 11h15 às 12h00
+
+|    Nome     |      Presente      |
+| :---------: | :----------------: |
+| Alexandre   | :white_check_mark: |
+| Camila      | :white_check_mark: |
+| Gabriel     | :white_check_mark: |
+| João Victor | :white_check_mark: |
+| Matheus     | :white_check_mark: |
+| Vinícius    | :white_check_mark: |
 
 ## Papéis
 
@@ -31,14 +40,3 @@
 ## Pareamento
 
 Não se teve pareamento definido para essa Sprint devido os objetivos da semana.
-
-## Presença
-
-|    Nome     |      Presente      |
-| :---------: | :----------------: |
-| Alexandre   | :white_check_mark: |
-| Camila      | :white_check_mark: |
-| Gabriel     | :white_check_mark: |
-| João Victor | :white_check_mark: |
-| Matheus     | :white_check_mark: |
-| Vinícius    | :white_check_mark: |
