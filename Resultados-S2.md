@@ -26,3 +26,7 @@ Semana: de 22/04 a 28/04
 ![Quadro de Conhecimento](https://i.imgur.com/8BWnfjY.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
+
+## Burndown
+
+!{Burndown S2](https://i.imgur.com/rcFefIe.png)
