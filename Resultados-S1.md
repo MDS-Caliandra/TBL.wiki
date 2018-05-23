@@ -30,3 +30,7 @@ Semana: de 15/04 a 21/04
 Foram elaboradas perguntas a respeito da funcionalidade a ser desenvolvida na Release 01. Na segunda-feira 16/04, essas perguntas foram utilizadas em reunião com o cliente para fazer o levantamento de requisitos.
 
 [Documento Perguntas](https://drive.google.com/file/d/1fxjHTvWlvRL2UuawZA8usP8pGWOkS2vu/view?usp=sharing)
+
+## Burndown
+
+![Burndown S1](https://i.imgur.com/GhEK7Tz.png)
