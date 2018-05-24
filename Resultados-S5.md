@@ -28,12 +28,12 @@ Semana: de 17/05 a 23/05
 
 ## Evolução do Conhecimentos
 
-![Quadro de Evolução]()
+![Quadro de Evolução](https://i.imgur.com/8vF3h37.png)
 
 ![Legenda](https://i.imgur.com/2aovsjp.png)
 
 ## Quadro de Conhecimentos
 
-![Quadro de Conhecimento]()
+![Quadro de Conhecimento](https://i.imgur.com/NTK842M.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
