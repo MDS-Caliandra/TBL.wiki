@@ -19,21 +19,6 @@
 | Vinícius    | Desenvolvedor |
 
 ## Backlog
-Não ouve atualização nas demandas para a nova sprint e foi dado continuidade aos da sprint anterior
-
-## Pareamento
-
-O pareamento para essa Sprint foi realizado por meio do quadro de conhecimentos.
-
-| _Equipe Caliandra_ | Alexandre | Camila | Gabriel | João Victor | Matheus | Vinícius |
-| :----------------: | :-------: | :----: | :-----: | :---------: | :-----: | :------: |
-|    **Alexandre**   |           |   :o:  |         |             |         |          |
-|      **Camila**    |           |        |         |             |         |          |
-|     **Gabriel**    |           |        |         |             |         |    :o:   |
-|   **João Victor**  |           |        |         |             |   :o:   |          |
-|     **Matheus**    |           |        |         |             |         |          |
-|    **Vinícius**    |           |        |         |             |         |          |
-
 | ID | Descrição | Responsáveis | Status | Story Points |
 | -- | --------- | :----------: | :----: | :----------: |
 | [#15](https://github.com/MDS-Caliandra/TBL/issues/15) | Eu como professor desejo ter acesso as notas da avaliação em pares. | Todos | Nova | 5 |
@@ -48,6 +33,19 @@ O pareamento para essa Sprint foi realizado por meio do quadro de conhecimentos.
 | [#28](https://github.com/mds-caliandra/tbl/issues/28) |  Desenvolver a model da Avaliação em Pares | Todos | Nova | 3 |
 | [#29](https://github.com/mds-caliandra/tbl/issues/29) |  Editar os métodos da view | Todos | Nova | 5 |
 | [#30](https://github.com/mds-caliandra/tbl/issues/30) |  Ajustar o urlpatterns e o review_patterns | Todos | Nova | 2 |
+
+## Pareamento
+
+O pareamento para essa Sprint foi realizado por meio do quadro de conhecimentos.
+
+| _Equipe Caliandra_ | Alexandre | Camila | Gabriel | João Victor | Matheus | Vinícius |
+| :----------------: | :-------: | :----: | :-----: | :---------: | :-----: | :------: |
+|    **Alexandre**   |           |   :o:  |         |             |         |          |
+|      **Camila**    |           |        |         |             |         |          |
+|     **Gabriel**    |           |        |         |             |         |    :o:   |
+|   **João Victor**  |           |        |         |             |   :o:   |          |
+|     **Matheus**    |           |        |         |             |         |          |
+|    **Vinícius**    |           |        |         |             |         |          |
 
 ## Presença
 
