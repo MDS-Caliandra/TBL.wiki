@@ -20,13 +20,12 @@
 
 ## Backlog
 
-| ID | Descrição | Responsáveis | Status |
-| -- | --------- | :----------: | :----: |
-| [#8](https://github.com/MDS-Caliandra/TBL/issues/8) | Realizar uma reunião para obter as estória de usuário necessárias para desenvolver a Release 1 | Todos | Nova |
-| [US01](https://github.com/MDS-Caliandra/TBL/issues/14) | Eu como administrador desejo limitar o número de pontos a serem distribuídos | João Victor e Matheus| Nova |
-| [US08](https://github.com/MDS-Caliandra/TBL/issues/21) | Eu como aluno desejo que ter um botão com as instruções sobre a avaliação em pares | Alexandre e Camila | Nova |
-| [US09](https://github.com/MDS-Caliandra/TBL/issues/22) | Eu como professor quero que seja atribuído a nota zero caso o aluno não avalie | Gabriel e Vinícius | Nova |
-| [US11](https://github.com/MDS-Caliandra/TBL/issues/24) | Eu como administrador desejo que a pontuação seja dada em números inteiros | Alexandre e Camila | Nova |
+| ID | Descrição | Responsáveis | Status | Story Points |
+| -- | --------- | :----------: | :----: | :----------: |
+| [#13](https://github.com/MDS-Caliandra/TBL/issues/13) | Feedback pré ponto de controle | Todos | Nova | 0 |
+| [#25](https://github.com/MDS-Caliandra/TBL/issues/25) | Elaboração do Modelo do Banco de Dados da Avaliação em Pares | Todos | Nova | 3 |
+| [#26](https://github.com/MDS-Caliandra/TBL/issues/26) | Elaborar página de Resultados das Sprints: Daily Meetings, Quadro de Evolução, Quadro de Conhecimentos, Presença Sprint Review, Quadros de Burndown | Todos | Nova | 3 |
+
 
 
 ## Pareamento
