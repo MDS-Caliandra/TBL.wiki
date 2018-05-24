@@ -25,12 +25,11 @@ Não se teve pareamento definido para essa Sprint devido os objetivos da semana.
 
 ## Backlog
 
-| ID | Descrição | Responsáveis | Status |
-| -- | --------- | :----------: | :----: |
-| [US01](https://github.com/MDS-Caliandra/TBL/issues/14) | Eu como administrador desejo limitar o número de pontos a serem distribuídos | João Victor e Matheus| Nova |
-| [US08](https://github.com/MDS-Caliandra/TBL/issues/21) | Eu como aluno desejo que ter um botão com as instruções sobre a avaliação em pares | Alexandre e Camila | Nova |
-| [US09](https://github.com/MDS-Caliandra/TBL/issues/22) | Eu como professor quero que seja atribuído a nota zero caso o aluno não avalie | Gabriel e Vinícius | Nova |
-| [US11](https://github.com/MDS-Caliandra/TBL/issues/24) | Eu como administrador desejo que a pontuação seja dada em números inteiros | Alexandre e Camila | Nova |
+| ID | Descrição | Responsáveis | Status | Story Points |
+| -- | --------- | :----------: | :----: | :----------: |
+| [#14](https://github.com/MDS-Caliandra/TBL/issues/14) | Eu como administrador desejo limitar o número de pontos a serem distribuídos | João Victor e Matheus| Nova | 2 |
+| [#21](https://github.com/MDS-Caliandra/TBL/issues/21) | Eu como aluno desejo que ter um botão com as instruções sobre a avaliação em pares | Alexandre e Camila | Nova | 1 |
+| [#24](https://github.com/MDS-Caliandra/TBL/issues/24) | Eu como administrador desejo que a pontuação seja dada em números inteiros | Alexandre e Camila | Nova | 1 |
 
 ## Presença
 
