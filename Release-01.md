@@ -6,4 +6,4 @@ Por exemplo: há 5 membros na equipe, então cada membro terá 100 pontos para d
 
 ## Diagrama de Classe
 
-![Diagrama](https://i.imgur.com/u9w5Kz7.png)
+![Diagrama](https://i.imgur.com/HfP5mqa.png)
