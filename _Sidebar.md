@@ -23,6 +23,14 @@
 * **Sprint 5**
   * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S5)
   * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-S5)
-* **Sprint 6**
-  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S6)
-  * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-S6)
+
+### Sprints Release 02
+* **Sprint 1**
+  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-R2S1)
+  * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-R2S1)
+* **Sprint 2**
+  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-R2S2)
+  * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-R2S2)
+* **Sprint 3**
+  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-R2S3)
+  * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-R2S3)
