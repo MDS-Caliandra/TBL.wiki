@@ -5,7 +5,7 @@
 
 **Local:** FGA-UnB
 
-**Horário:**
+**Horário:** 12h00 às 13h50
 
 |    Nome     |      Presente      |
 | :---------: | :----------------: |
