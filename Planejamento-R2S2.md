@@ -45,7 +45,7 @@
 | [#12](https://github.com/MDS-Caliandra/TBL/issues/54) | Criar Método que pegue todos os alunos | Vinícius | Nova  | 1 |
 | [#13](https://github.com/MDS-Caliandra/TBL/issues/55) | Criar Método que pegue o iRAT| Matheus, Vinícius e João | Nova  | 2 |
 | [#14](https://github.com/MDS-Caliandra/TBL/issues/56) | Criar Método que pegue o gRAT | Matheus, Vinícius e João | Nova  | 2 |
-| [#15](https://github.com/MDS-Caliandra/TBL/issues/57) | Criar Método que pegue o Professor | João | Nova  | * |
+| [#15](https://github.com/MDS-Caliandra/TBL/issues/57) | Criar Método que pegue o Professor | João | Nova  | 1 |
 | [#16](https://github.com/MDS-Caliandra/TBL/issues/58) | Criar método que gera os gráficos | Camila e Gabriel | Nova  | 13 |
 
 ## Pareamento
