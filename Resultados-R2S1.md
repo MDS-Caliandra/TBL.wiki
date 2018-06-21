@@ -34,6 +34,6 @@ Semana: de 04/06 a 13/06
 
 ## Quadro de Conhecimentos
 
-![Quadro de Conhecimento](https://i.imgur.com/NTK842M.png)
+![Quadro de Conhecimento]()
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
