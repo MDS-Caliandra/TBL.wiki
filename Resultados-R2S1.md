@@ -11,7 +11,7 @@
 
 ## _Daily Meeting_
 
-Semana: de 17/05 a 23/05
+Semana: de 04/06 a 13/06
 
 |    Nome     |  Quinta |  Sexta  |  Sábado | Domingo | Segunda |  Terça  |  Quarta  |
 | :---------: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :-------: |
