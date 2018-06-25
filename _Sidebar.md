@@ -32,6 +32,3 @@
 * **Sprint 2**
   * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-R2S2)
   * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-R2S2)
-* **Sprint 3**
-  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-R2S3)
-  * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-R2S3)
