@@ -7,3 +7,7 @@ Por exemplo: há 5 membros na equipe, então cada membro terá 100 pontos para d
 ## Diagrama de Classe
 
 ![Diagrama](https://i.imgur.com/HfP5mqa.png)
+
+## Apresentação
+
+[Apresentação Release 1](https://prezi.com/view/H7QwEtTzzUqmysxpSZJL/)
