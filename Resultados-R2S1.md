@@ -1,4 +1,8 @@
-## Sprint Review 
+## _Sprint Review_ 
+
+Percebeu-se uma dificuldade na elaboração dos testes da Avaliação em Pares nessa Sprint, por isso solicitou-se para a professora, juntamente com outros grupos, uma aula com os monitores sobre a elaboração de teste e adiou-se o deadline da [Issue 36](https://github.com/MDS-Caliandra/TBL/issues/36) para a Sprint 7.
+
+
 
 |    Nome     |      Presente      |
 | :---------: | :----------------: |
