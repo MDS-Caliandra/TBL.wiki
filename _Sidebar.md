@@ -27,7 +27,7 @@
 
 ### Sprints Release 02
 * **Sprint 6**
-  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-R6)
+  * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S6)
   * [Resultados](https://github.com/MDS-Caliandra/TBL/wiki/Resultados-S6)
 * **Sprint 7**
   * [Planejamento](https://github.com/MDS-Caliandra/TBL/wiki/Planejamento-S7)
