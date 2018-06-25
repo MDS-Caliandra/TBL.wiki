@@ -41,3 +41,8 @@ Semana: de 04/06 a 13/06
 ![Quadro de Conhecimento](https://i.imgur.com/3N5FvrG.png)
 
 ![Legenda](https://i.imgur.com/XGoT5g6.png)
+
+
+## Burndown
+
+![Burndown Sprint 6](https://i.imgur.com/ytSDDoh.png)
