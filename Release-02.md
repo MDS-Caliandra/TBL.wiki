@@ -11,3 +11,8 @@
 ## Diagrama de Classe
 
 ![Diagrama](https://i.imgur.com/EdRDuhQ.png)
+
+
+## Apresentação
+
+[Apresentação Release 2](https://docs.google.com/presentation/d/1dlHXDLXSwB458C_z6qU4gngXv3h05mZfR0cGAVVZ2kQ/edit?usp=sharing)
